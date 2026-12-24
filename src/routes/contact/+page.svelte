@@ -248,15 +248,14 @@
 
 					<div class="relative z-10 flex flex-row gap-0">
 						<div class="flex flex-1 flex-col gap-4 p-4 sm:p-6">
-							<div class="flex flex-col gap-4 lg:flex-row lg:items-stretch lg:gap-5">
+							<div class="flex flex-col gap-4 md:flex-row md:items-stretch md:gap-5">
 								<div
-									class="relative hidden shrink-0 overflow-hidden rounded-xl lg:block"
-									style="width: 150px;"
+									class="relative hidden h-44 w-full shrink-0 overflow-hidden rounded-xl sm:h-48 md:block md:h-auto md:aspect-auto md:w-[150px]"
 								>
 									<img
 										src={monkeyImg}
 										alt="Monkey with sunglasses and headphones"
-										class="h-full w-full object-cover"
+										class="h-full w-full object-cover object-bottom md:absolute md:inset-0"
 										style="filter: grayscale(0.2) brightness(0.9);"
 									/>
 									<div class="absolute inset-0 rounded-xl border border-white/10"></div>
